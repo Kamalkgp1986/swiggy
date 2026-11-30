@@ -2,5 +2,7 @@ kgp
 blore
 hwh
 hyd
-WL
-kkd
+wl
+tpty
+sklm
+
